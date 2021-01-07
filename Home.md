@@ -43,4 +43,5 @@ STS 개발 툴을 이용해, 프로젝트를 만드는 것 부터 HTML, CSS, Dat
 10. interface 생성
 11. ServiceImpl class 생성
 12. Controller class 생성
+13. 웹 페이지 jsp 파일들 생성
 13. 웹 페이지 layout
