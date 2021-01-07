@@ -31,15 +31,16 @@ STS 개발 툴을 이용해, 프로젝트를 만드는 것 부터 HTML, CSS, Dat
 
 대략적인 순서는 이렇다.
 
-1. 프로젝트 생성
-2. UTF-8 encoding filter 추가
-3. Library Dependency 추가
-4. root-context.xml 설정
-5. mybatis-config.xml 파일 생성
-6. mapper 파일 생성
-7. VO class 생성
-8. DAO class 생성
-9. interface 생성
-10. ServiceImpl class 생성
-11. Controller class 생성
-12. 웹 페이지 layout
+1. Spring MVC 프로젝트 생성
+2. Database table 생성 (members, csee, popular, hot, class)
+3. UTF-8 encoding filter 추가
+4. Library Dependency 추가
+5. root-context.xml 설정
+6. mybatis-config.xml 파일 생성
+7. mapper 파일 생성
+8. VO class 생성
+9. DAO class 생성
+10. interface 생성
+11. ServiceImpl class 생성
+12. Controller class 생성
+13. 웹 페이지 layout
