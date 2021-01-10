@@ -34,7 +34,7 @@ STS 개발 툴을 이용해, 프로젝트를 만드는 것 부터 HTML, CSS, Dat
 0. 계획 1/6
 1. Spring MVC 프로젝트 생성 1/7
 2. Database table 생성 (members, csee, popular, hot, class) 1/8
-3. root-context.xml 설정 1/9
+3. root-context.xml 설정 1/11
 4. mybatis-config.xml 파일 생성 1/11
 5. mapper 파일 생성 1/12
 6. VO class 생성 1/13
