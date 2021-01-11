@@ -40,7 +40,7 @@ STS 개발 툴을 이용해, 프로젝트를 만드는 것 부터 HTML, CSS, Dat
 6. VO class 생성 1/13
 7. DAO class 생성 1/14
 8. interface 생성 1/15
-9. ServiceImpl class 생성 1/16
+9. ServiceImpl class 생성 1/15
 10. Controller class 생성 1/18
 11. 웹 페이지 layout, css, javascript 적용 1/19-21
 
@@ -48,9 +48,9 @@ STS 개발 툴을 이용해, 프로젝트를 만드는 것 부터 HTML, CSS, Dat
 
 12. MyBatis Mapper XML file 생성 1/22
 13. VO class 생성 1/22
-14. DAO class 생성 1/23
+14. DAO class 생성 1/22
 15. ServiceImpl class 생성 1/25
-16. Controller class 생성 1/26
-17. 로그인 페이지 layout, css, javascript 적용 1/27
+16. Controller class 생성 1/25
+17. 로그인 페이지 layout, css, javascript 적용 1/26-27
 18. 로그인 interceptor class 생성 1/28
-19. interceptor 설정 (xml file) 1/29
+19. interceptor 설정 (xml file) 1/28
