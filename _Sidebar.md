@@ -10,7 +10,7 @@
 
 3. [root-context.xml](https://github.com/lyw3447/2021WebCamp/wiki/3.-root-context.xml)
 
-## 게시판 기능
+## 2. 게시판 기능
 
 4. [mybatis-config.xml](https://github.com/lyw3447/2021WebCamp/wiki/4.-mybatis-config.xml)
 
@@ -32,7 +32,7 @@
 
 11-3. [웹페이지(3)](https://github.com/lyw3447/2021WebCamp/wiki/11-3.-editform.jsp-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EB%A7%88%EB%AC%B4%EB%A6%AC(csee,-detail,-editform.jsp))
 
-## Login 기능
+## 3. Login 기능
 
 12. [로그인 mapper](https://github.com/lyw3447/2021WebCamp/wiki/12.-Login-mapper-%EC%83%9D%EC%84%B1)
 
