@@ -26,11 +26,11 @@
 
 10. [게시판 Conrtoller](https://github.com/lyw3447/2021WebCamp/wiki/10.-CseeController-%EC%83%9D%EC%84%B1)
 
-11-1. [웹페이지 Layout](https://github.com/lyw3447/2021WebCamp/wiki/11-1.-%EC%9B%B9%ED%8E%98%EC%9D%B4%EC%A7%80-Layout)
+11-1. [게시판 페이지 Layout](https://github.com/lyw3447/2021WebCamp/wiki/11-1.-%EC%9B%B9%ED%8E%98%EC%9D%B4%EC%A7%80-Layout)
 
-11-2. [웹페이지(2)](https://github.com/lyw3447/2021WebCamp/wiki/11-2.-cseelist.jsp-detail.jsp-%EC%99%84%EC%84%B1)
+11-2. [게시판 페이지(2)](https://github.com/lyw3447/2021WebCamp/wiki/11-2.-cseelist.jsp-detail.jsp-%EC%99%84%EC%84%B1)
 
-11-3. [웹페이지(3)](https://github.com/lyw3447/2021WebCamp/wiki/11-3.-editform.jsp-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EB%A7%88%EB%AC%B4%EB%A6%AC(csee,-detail,-editform.jsp))
+11-3. [게시판 페이지(3)](https://github.com/lyw3447/2021WebCamp/wiki/11-3.-editform.jsp-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EB%A7%88%EB%AC%B4%EB%A6%AC(csee,-detail,-editform.jsp))
 
 ## 3. Login 기능
 
