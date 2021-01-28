@@ -44,11 +44,11 @@
 
 16. [로그인 페이지 login.jsp](https://github.com/lyw3447/2021WebCamp/wiki/16.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-(login.jsp))
 
-18. [로그인 페이지 intro.jsp](https://github.com/lyw3447/2021WebCamp/wiki/17.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-(intro.jsp))
+17. [로그인 페이지 intro.jsp](https://github.com/lyw3447/2021WebCamp/wiki/17.-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-(intro.jsp))
 
-19. [interceptor class 생성]()
+18. [interceptor class 생성](https://github.com/lyw3447/2021WebCamp/wiki/18.-Interceptor_class)
 
-20. [interceptor xml 설정]()
+19. [interceptor xml 설정](https://github.com/lyw3447/2021WebCamp/wiki/19.-Interceptor-%EC%84%A4%EC%A0%95)
 
 ## 4. 정리
 
